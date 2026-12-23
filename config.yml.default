@@ -1,0 +1,79 @@
+token: ""
+url: "https://lichess.org/"
+
+engine:
+  dir: "/usr/games"
+  name: "stockfish"
+  protocol: "uci"
+  ponder: true
+  polyglot:
+    enabled: false
+  uci_options:
+    Hash: 128
+    Threads: 2
+
+abort_time: 20
+fake_think_time: false
+rate_limiting_delay: 0
+move_overhead: 2000
+max_takebacks_accepted: 0
+
+draw_or_resign:
+  resign_enabled: false
+  offer_draw_enabled: false
+  resign_threshold: -1000
+  draw_threshold: 0
+
+quit_after_all_games_finish: false
+
+challenge:
+  concurrency: 1
+  sort_by: "best"
+  preference: "none"
+  accept_bot: true
+  only_bot: false
+  max_increment: 180
+  min_increment: 0
+  max_base: 10800
+  min_base: 0
+  variants:
+    - standard
+  time_controls:
+    - bullet
+    - blitz
+    - rapid
+    - classical
+  modes:
+    - casual
+    - rated
+
+matchmaking:
+  allow_matchmaking: true
+  matchmaking_modes:
+    - casual
+    - rated
+  challenge_variant: "standard"
+  challenge_timeout: 10
+  challenge_initial_time:
+    - 30
+    - 60
+    - 180
+  challenge_increment:
+    - 0
+    - 1
+  opponent_min_rating: 600
+  opponent_max_rating: 4000
+  opponent_rating_difference: 500
+  challenge_mode: "random"
+  delay_after_decline: "none"
+
+greeting:
+  hello: "Olá! Boa partida."
+  goodbye: "GG!"
+  hello_spectators: ""
+  goodbye_spectators: "Obrigado por assistir!"
+
+pgn_directory: ""
+logging:
+  logfile: "lichess_bot.log"
+  move_file: ""
